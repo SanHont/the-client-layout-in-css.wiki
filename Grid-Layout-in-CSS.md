@@ -13,6 +13,8 @@ De 9 layouts worden op de volgende manieren opgelost:
 8. 3 columns en 2 rows
 9. 2 columns en 3 rows
 
+Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css](https://github.com/fdnd-task/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen.
+
 ## Ontwerpen
 In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, en 9 van de advanced layout. Deze schetsen kon ik goed gebruiken om makkelijk te zien hoeveel columns en rows ik nodig had om de juiste layout te maken. 
 <br>Hier onder de 9 basic layout schetsen en 9 advanced layout schetsen:
