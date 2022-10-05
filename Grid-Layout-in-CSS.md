@@ -68,9 +68,10 @@ footer{
 ```
 
 ## Integreren
-Als eerste heb ik een commit en push gedaan naar Github zodat ik mijn voortgang binnen het project altijd online terug kan vinden, dit is gedaan voor elke lay-out. Ik heb de eerste 9 basic lay-outs met grid-template-area gemaakt. In het begin was het een beetje zoeken hoe grid-template-area eigenlijk werkt, na lay-out 1 ging het wel wat makkelijker, ik vind de advanced lay-outs nog steeds wel lastig (niet verder gekomen dan lay-out 2).
+Als eerste heb ik een commit en push gedaan naar Github zodat ik mijn updates binnen het project altijd online terug kan vinden, dit is gedaan voor elke lay-out. Ik heb de eerste 9 basic lay-outs met grid-template-area gemaakt. Bij de eerste layout was het nog even kijken hoe het precies werkte maar daarna gingen alle basic layouts eigenlijk wel heel makkelijk. De advanced lay-outs vind ik wel lastig en zijn niet allemaal gelukt nog. Ik ben bij advanced layout 4 gekomen. 
 
 Linkje naar mijn lay-outs:
 <br>[lay-outs](https://sanhont.github.io/the-client-layout-in-css/src/)
 
 ## Testen
+Voor de testfase heb ik de repository geopend via de directe link en heb een check gedaan of alles werkt (het werkt!). Verder heb ik vergeleken met andere mensen uit mijn squad of we een beetje het zelfde hebben. Toen kwam ik er achter dat we op verschillende manieren het zelfde hebben kunnen maken. Bijvoorbeeld door meer of minder rows/columns te gebruiken.
