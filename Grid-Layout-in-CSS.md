@@ -15,7 +15,7 @@ De 9 layouts worden op de volgende manieren opgelost:
 
 ## Ontwerpen
 In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, dit kon ik goed gebruiken om makkelijk te zien hoeveel columns en rows ik nodig had om de juiste layout te maken. 
-Hier onder de 9 basic layout schetsen:
+<br>Hier onder de 9 basic layout schetsen:
 
 
 ## Bouwen
