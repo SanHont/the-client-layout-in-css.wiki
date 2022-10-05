@@ -1,5 +1,4 @@
 ## Analyseren
-
 We hebben de opdracht gekregen om Grid te leren voor layouts + de 9 basic layouts te maken in html. Voordat ik ben begonnen met de opdracht heb ik eerst deze guide voor Grid bestudeerd: [Complete guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/), nadat ik klaar was met bestuderen ben ik begonnen met onwerpen in de ontwerpfase.
 
 De 9 layouts worden op de volgende manieren opgelost:
@@ -17,6 +16,41 @@ De 9 layouts worden op de volgende manieren opgelost:
 ## Ontwerpen
 
 ## Bouwen
+Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
+
+```css
+    body {
+      margin: 0 auto;
+      max-width: 20em;
+      gap: 5px;
+      display: grid;
+      grid-template-columns: 1fr 2.5fr;
+      grid-template-rows: 1fr 5fr 0.7fr;
+      grid-template-areas:
+        'header header'
+        'nav main'
+        'footer footer';
+    }
+      }
+```
+
+```css
+header{
+  grid-area: header;
+}
+
+nav{
+  grid-area: nav;
+}
+
+main{
+  grid-area: main;
+}
+
+footer{
+  grid-area: footer;
+}
+```
 
 ## Integreren
 
