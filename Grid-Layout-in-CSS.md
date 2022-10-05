@@ -19,7 +19,7 @@ In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die
 
 <img src="https://user-images.githubusercontent.com/112860052/194051429-32dd851c-94c4-4de9-92c8-b8bf30718e4a.png" width="25%">
 <img src="https://user-images.githubusercontent.com/112860052/194051444-d2343463-7887-453a-84bb-936547941198.png" width="25%">
-<img src="" width="25%">
+<img src="https://user-images.githubusercontent.com/112860052/194059625-1a538ce7-95ba-43ed-807a-c91613fd4a1f.png" width="25%">
 
 ## Bouwen
 Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
