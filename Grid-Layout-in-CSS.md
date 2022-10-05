@@ -26,6 +26,13 @@ In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die
 ## Bouwen
 Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
 
+* Met grid-template-areas zijn alle elementen binnen het grid gedefinieerd
+* Met grid-template-area zijn de html document elementen op het grid toegepast
+* Met grid-template-columns zijn de waardes van de kolommen aangepast (hoogte)
+* Met grid-template-rows zijn de waardes van de rows aangepast (breedte)
+
+_Hieronder een voorbeeld van basic layout 1:_
+
 ```css
     body {
       margin: 0 auto;
@@ -41,7 +48,7 @@ Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
     }
       }
 ```
-
+_De namen van de html documenten op het grid zijn in deze opdracht niet veranderd en is overal hetzelfde_
 ```css
 header{
   grid-area: header;
@@ -61,5 +68,9 @@ footer{
 ```
 
 ## Integreren
+Als eerste heb ik een commit en push gedaan naar Github zodat ik mijn voortgang binnen het project altijd online terug kan vinden, dit is gedaan voor elke lay-out. Ik heb de eerste 9 basic lay-outs met grid-template-area gemaakt. In het begin was het een beetje zoeken hoe grid-template-area eigenlijk werkt, na lay-out 1 ging het wel wat makkelijker, ik vind de advanced lay-outs nog steeds wel lastig (niet verder gekomen dan lay-out 2).
+
+Linkje naar mijn lay-outs:
+<br>[lay-outs](https://sanhont.github.io/the-client-layout-in-css/src/)
 
 ## Testen
