@@ -14,9 +14,12 @@ De 9 layouts worden op de volgende manieren opgelost:
 9. 2 columns en 3 rows
 
 ## Ontwerpen
-In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, dit kon ik goed gebruiken om makkelijk te zien hoeveel columns en rows ik nodig had om de juiste layout te maken. 
-<br>Hier onder de 9 basic layout schetsen:
+In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, en 9 van de advanced layout. Deze schetsen kon ik goed gebruiken om makkelijk te zien hoeveel columns en rows ik nodig had om de juiste layout te maken. 
+<br>Hier onder de 9 basic layout schetsen en 9 advanced layout schetsen:
 
+<img src="https://user-images.githubusercontent.com/112860052/194051429-32dd851c-94c4-4de9-92c8-b8bf30718e4a.png" width="25%">
+<img src="https://user-images.githubusercontent.com/112860052/194051444-d2343463-7887-453a-84bb-936547941198.png" width="25%">
+<img src="" width="25%">
 
 ## Bouwen
 Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
