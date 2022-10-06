@@ -26,10 +26,10 @@ In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die
 ## Bouwen
 Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
 
-* Met grid-template-areas zijn alle elementen binnen het grid gedefinieerd
-* Met grid-template-area zijn de html document elementen op het grid toegepast
-* Met grid-template-columns zijn de waardes van de kolommen aangepast (hoogte)
-* Met grid-template-rows zijn de waardes van de rows aangepast (breedte)
+* Met `grid-template-areas` zijn alle elementen binnen het grid gedefinieerd
+* Met `grid-template-area` zijn de html document elementen op het grid toegepast
+* Met `grid-template-columns` zijn de waardes van de kolommen aangepast (hoogte)
+* Met `grid-template-rows` zijn de waardes van de rows aangepast (breedte)
 
 _Hieronder een voorbeeld van basic layout 1:_
 
